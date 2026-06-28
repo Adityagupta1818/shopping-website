@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GlowCart - Premium Vanilla E-Commerce App
 
 A modern, highly aesthetic e-commerce web application built using standard **HTML5, CSS3, and Vanilla JavaScript**.
@@ -83,3 +84,7 @@ Since this app uses vanilla HTML, CSS, and JS:
 - **All Products**: `https://dummyjson.com/products?limit=194`
 - **Single Product Details**: `https://dummyjson.com/products/{id}`
 - **Category Filter**: `https://dummyjson.com/products/category/{category_name}`
+=======
+# shopping-website
+Ecommerce project using HTML CSS JavaScript
+>>>>>>> 7074b6dd5542a5816cb1bfdcbab7e4a50ff6a6f6
