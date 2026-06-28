@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop the latest premium products. Browse categories, filter, and purchase online with our seamless interface.">
+    <title>GlowCart | Premium E-Commerce Experience</title>
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Common Cart and Theme Helpers -->
+    <script src="js/cart-helper.js"></script>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                GlowCart<span class="logo-dot"></span>
+            </a>
+            
+            <div class="nav-actions">
+                <!-- Theme Switch Toggle -->
+                <button class="nav-btn theme-switch" id="theme-toggle" aria-label="Toggle dark mode">
+                    <!-- Icon populated by js/cart-helper.js -->
+                </button>
+                
+                <!-- Cart Anchor -->
+                <a href="cart.html" class="nav-btn" id="cart-nav-link" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+                    </svg>
+                    <span class="badge" id="cart-badge" style="display: none;">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Header -->
+    <section class="hero">
+        <div class="container">
+            <h1>Elevate Your Lifestyle with <span>GlowCart</span></h1>
+            <p>Discover a curated collection of premium products across beauty, electronics, fashion, and daily essentials.</p>
+        </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <main class="container">
+        <!-- Search and Sorting Controls -->
+        <div class="shop-controls">
+            <!-- Search bar -->
+            <div class="search-box-container">
+                <span class="search-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+                    </svg>
+                </span>
+                <input type="text" id="search-bar" class="search-input" placeholder="Search for products, brands, or categories..." autocomplete="off">
+            </div>
+            
+            <!-- Category Chips & Sorting -->
+            <div class="filter-bar">
+                <div class="categories-container" id="categories-container">
+                    <button class="category-chip active" data-category="all">All Products</button>
+                    <!-- Dynamically populated categories -->
+                </div>
+                
+                <select id="sort-by" class="sort-select" aria-label="Sort products">
+                    <option value="default">Sort by: Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="rating">Customer Rating</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Products Grid Container -->
+        <div class="products-grid" id="products-grid">
+            <!-- Initial Skeleton Loaders (12 items) -->
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+            <div class="skeleton-card">
+                <div class="skeleton-image skeleton"></div>
+                <div class="skeleton-text title skeleton"></div>
+                <div class="skeleton-text skeleton"></div>
+                <div class="skeleton-text price skeleton"></div>
+                <div class="skeleton-button skeleton"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 GlowCart Store. Designed for premium performance.</p>
+        </div>
+    </footer>
+
+    <!-- Page Specific Script -->
+    <script src="js/list.js"></script>
+</body>
+</html>

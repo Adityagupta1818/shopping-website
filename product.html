@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View detailed product specifications, reviews, and pricing. Add to cart instantly.">
+    <title>Product Details | GlowCart</title>
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Common Cart and Theme Helpers -->
+    <script src="js/cart-helper.js"></script>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="nav-logo">
+                GlowCart<span class="logo-dot"></span>
+            </a>
+            
+            <div class="nav-actions">
+                <!-- Theme Switch Toggle -->
+                <button class="nav-btn theme-switch" id="theme-toggle" aria-label="Toggle dark mode">
+                    <!-- Icon populated by js/cart-helper.js -->
+                </button>
+                
+                <!-- Cart Anchor -->
+                <a href="cart.html" class="nav-btn" id="cart-nav-link" aria-label="Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+                    </svg>
+                    <span class="badge" id="cart-badge" style="display: none;">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container" style="padding-top: 40px;">
+        <!-- Breadcrumb Navigation -->
+        <nav style="margin-bottom: 24px; font-size: 14px; font-weight: 600; color: var(--text-secondary);">
+            <a href="index.html" style="color: var(--text-secondary); text-decoration: none; transition: color var(--transition-fast);">Home</a>
+            <span style="margin: 0 8px;">/</span>
+            <span id="breadcrumb-category" style="text-transform: capitalize;">Category</span>
+            <span style="margin: 0 8px;">/</span>
+            <span id="breadcrumb-title" style="color: var(--text);">Product Name</span>
+        </nav>
+
+        <!-- Product Main details grid -->
+        <div class="details-layout" id="details-layout">
+            <!-- Left Column: Gallery (Skeletons will be replaced dynamically) -->
+            <div class="gallery-container">
+                <div class="main-image-viewport skeleton" style="height: 450px;"></div>
+                <div class="thumbnails-grid">
+                    <div class="thumbnail-card skeleton" style="width: 80px; height: 80px;"></div>
+                    <div class="thumbnail-card skeleton" style="width: 80px; height: 80px;"></div>
+                    <div class="thumbnail-card skeleton" style="width: 80px; height: 80px;"></div>
+                </div>
+            </div>
+
+            <!-- Right Column: Specs & Buy Controls -->
+            <div class="details-content">
+                <div class="skeleton-text skeleton" style="width: 30%; height: 20px; margin-bottom: 12px; margin-left: 0;"></div>
+                <div class="skeleton-text title skeleton" style="width: 90%; height: 40px; margin-bottom: 16px; margin-left: 0;"></div>
+                <div class="skeleton-text skeleton" style="width: 40%; height: 24px; margin-bottom: 24px; margin-left: 0;"></div>
+                <div class="skeleton-text skeleton" style="width: 100%; height: 120px; margin-bottom: 30px; margin-left: 0;"></div>
+                <div class="skeleton-button skeleton" style="width: 50%; height: 44px; margin-left: 0;"></div>
+            </div>
+        </div>
+
+        <!-- Customer Reviews Panel -->
+        <section class="reviews-section">
+            <h2 class="reviews-heading">Customer Reviews</h2>
+            <div class="reviews-grid" id="reviews-grid">
+                <!-- Skeletons -->
+                <div class="review-card" style="opacity: 0.5;">
+                    <div class="skeleton-text skeleton" style="width: 25%; margin-left: 0;"></div>
+                    <div class="skeleton-text skeleton" style="width: 80%; margin-left: 0;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Products Section -->
+        <section style="margin-top: 60px; margin-bottom: 80px; border-top: 1px solid var(--border); padding-top: 40px;">
+            <h2 style="font-size: 24px; font-weight: 800; margin-bottom: 24px;">Related Products</h2>
+            <div class="products-grid" id="related-products-grid">
+                <!-- Skeletons will be replaced dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 GlowCart Store. Designed for premium performance.</p>
+        </div>
+    </footer>
+
+    <!-- Page Specific Script -->
+    <script src="js/detail.js"></script>
+</body>
+</html>
